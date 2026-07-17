@@ -604,7 +604,7 @@ def main() -> int:
 
     temp_dir: Path | None = None
     if args.input.is_file() and args.input.suffix.lower() == ".zip":
-        temp_dir = Path(tempfile.mkdtemp(prefix="uae-contact-extractor-"))
+        temp_dir = Path(tempfile.mkdtemp(prefix="sheetsift-"))
         logging.info("Extracting ZIP to %s", temp_dir)
         safe_extract_zip(args.input, temp_dir)
         input_root = temp_dir

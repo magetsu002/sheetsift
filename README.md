@@ -1,4 +1,4 @@
-# Strict UAE Contact Extractor
+# Strict SheetSift
 
 This tool extracts **only trustworthy same-row name and UAE mobile pairs** from `.xlsx`, `.xlsm`, and `.xls` files.
 
